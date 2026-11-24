@@ -1,3 +1,5 @@
+![Shelly-Datenpipeline mit Supabase und ChatGPT](images/Shelly-Datenpipeline%20mit%20Supabase%20und%20ChatGPT.webp)
+
 # Ich frag meine Steckdose! – Shelly + Supabase + ChatGPT
 
 Ein Shelly Plug S Gen3 misst den Stromverbrauch deines Arbeitsplatzes, Supabase speichert die Daten, und ChatGPT beantwortet per Text oder Sprache Fragen wie *„Was hat mein Arbeitsplatz heute verbraucht?“*
