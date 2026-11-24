@@ -1,0 +1,6 @@
+# Lokale, mit Schlüsseln konfigurierte Kopien niemals committen
+*.local.js
+*.secret*
+.env
+.env.*
+*.key
