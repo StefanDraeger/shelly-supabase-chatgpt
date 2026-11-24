@@ -6,10 +6,7 @@ Ein Shelly Plug S Gen3 misst den Stromverbrauch deines Arbeitsplatzes, Supabase 
 
 ## So funktioniert's
 
-```text
-Shelly-Script → HTTPS-POST → Supabase-RPC → Minutenpuffer
-      → stündliche Verdichtung (pg_cron) → Stundenarchiv → Supabase-MCP → ChatGPT
-```
+![Neon-Energiefluss von Shelly zu ChatGPT: Shelly-Script, HTTPS-POST, Supabase-RPC, Minutenpuffer, stündliche Verdichtung, Stundenarchiv, Supabase-MCP, ChatGPT](images/Neon-Energiefluss%20von%20Shelly%20zu%20ChatGPT.webp)
 
 - Der Shelly sendet **selbst** alle 60 Sekunden – kein Raspberry Pi, kein Python-Sammler, kein Node-RED.
 - Minutenwerte liegen nur kurz im Puffer, Stundenwerte bleiben dauerhaft erhalten (spart Speicher im Supabase-Free-Tarif).
