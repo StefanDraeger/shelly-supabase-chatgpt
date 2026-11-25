@@ -50,6 +50,16 @@ Ein Shelly Plug S Gen3 misst den Stromverbrauch deines Arbeitsplatzes, Supabase 
 
 Details: [`docs/01-einrichtung.md`](docs/01-einrichtung.md)
 
+## Optionale Erweiterung: Historische Solarerträge importieren
+
+Wenn du Monatswerte eines Balkonkraftwerks aus der Shelly Cloud importieren möchtest, brauchst du das Basisschema aus [`01_schema.sql`](sql/01_schema.sql). Bei einem bestehenden Projekt mit `public.devices` kannst du direkt mit der Erweiterung beginnen.
+
+1. Führe [`09_monthly_production.sql`](sql/09_monthly_production.sql) einmal im Supabase SQL Editor aus. Das Skript legt die Monatstabelle an und aktiviert RLS.
+2. Registriere das Balkonkraftwerk in `public.devices`. Verwende dieselbe Geräte-ID im Python-Skript für den CSV-Import. Für diesen Import brauchst du keinen Geräte-Token.
+3. Erzeuge aus deinen CSV-Exporten die Datei `import_production.sql` mit dem Python-Skript und führe sie im Supabase SQL Editor aus.
+
+Die Anleitung zum CSV-Export und zur Umwandlung findest du im [Beitrag zu historischen Shelly-Daten](https://draeger-it.blog/balkonkraftwerk-shelly-csv-supabase-chatgpt/).
+
 ## Sicherheit
 
 - **Niemals** Publishable Key oder Geräte-Token ins Repository committen. Die Platzhalter `DEIN-…` / `HIER_…` lokal ersetzen.
